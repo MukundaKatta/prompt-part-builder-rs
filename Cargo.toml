@@ -1,0 +1,12 @@
+[package]
+name = "prompt-part-builder"
+version = "0.1.0"
+edition = "2021"
+description = "Build structured prompt parts: instruction, example, context, format, constraint"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/prompt-part-builder-rs"
+keywords = ["llm", "prompt", "builder", "templates", "agent"]
+categories = ["text-processing"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
